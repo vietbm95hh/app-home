@@ -12,7 +12,7 @@ class AuthController extends Controller
     /**
      * Display a listing of the resource.
      */
-    public function login(LoginRequest $request)
+    public function login(LoginRequest $request) 
     {
         //
         return $this->loginService->login($request->username, $request->password);
@@ -21,25 +21,28 @@ class AuthController extends Controller
     /**
      * Show the form for creating a new resource.
      */
-    public function create()
+    public function listUser() 
     {
         //
+        return $this->loginService->listUser();
     }
 
     /**
      * Store a newly created resource in storage.
      */
-    public function store(Request $request)
+    public function logout(Request $request)
     {
         //
+        return $this->loginService->logout();
     }
 
     /**
      * Display the specified resource.
      */
-    public function show(string $id)
+    public function resetPassword()
     {
         //
+        return $this->loginService->resetPassword();
     }
 
     /**
